@@ -9,9 +9,9 @@ L'API se trouve à l'URL suivante :
 
 Les requêtes authentifiées doivent être composées des headers suivants : 
 
-```json
+`
  Content-Type:application/x-www-form-urlencoded,
- Authorization:Bearer **TOKEN USER**```
+ Authorization:Bearer **TOKEN USER**'
 
 Une requête authentifiée avec les mauvais identifiants retourne l'erreur suivante :
 ```json { "errors": "Not Authenticated" }```
